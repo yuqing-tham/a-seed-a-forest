@@ -1,28 +1,30 @@
 ---
 import MainLayout from "../layouts/MainLayout.astro";
 
+const base = import.meta.env.BASE_URL;
+
 const projects = [
   {
     title: "I am part of the Earth",
-    image: "/images/earth-house.jpeg",
+    image: `${base}images/earth-house.jpeg`,
   },
   {
     title: "Earth Kiln Experience Class",
-    image: "/images/earth-kiln.jpeg",
+    image: `${base}images/earth-kiln.jpeg`,
   },
   {
     title: "Discovering the value in our children",
-    image: "/images/children-workshop.jpeg",
+    image: `${base}images/children-workshop.jpeg`,
   },
   {
     title: "new projects coming soon",
-    image: "/images/project-placeholder.jpg",
+    image: `${base}images/project-placeholder.jpg`,
   },
 ];
 ---
 
 <MainLayout title="Events & Activities | A Seed A Forest">
-  <section class="content-section projects-section">
+  <section class="content-section">
     <h1 class="section-title">- Our Projects -</h1>
 
     <div class="card-grid two-columns">
@@ -30,7 +32,7 @@ const projects = [
         <article class="content-card project-card">
           <img src={project.image} alt={project.title} loading="lazy" />
           <h2>{project.title}</h2>
-          <a href="/contact">Learn more →</a>
+          <a href={`${base}contact/`}>Learn more →</a>
         </article>
       ))}
     </div>

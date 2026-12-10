@@ -1,30 +1,37 @@
 ---
 import MainLayout from "../layouts/MainLayout.astro";
 
+const base = import.meta.env.BASE_URL;
+
 const values = [
   {
-    image: "/images/living-earth.jpeg",
+    image: `${base}images/living-earth.jpeg`,
     title: "Reconnecting with the Living Earth",
     text: "Return the land to the Earth. Restore our forests and allow nature to flourish once again. Forests exist not only for us, but to sustain and nurture countless forms of life. We believe that different forms of life should be given the space to coexist. For too long, economic and private interests have been placed above the wellbeing of the natural world. It is time for profit to make way for life to restore the balance of our ecosystems and give nature the space to heal.",
   },
   {
-    image: "/images/respecting-life.jpeg",
+    image: `${base}images/respecting-life.jpeg`,
     title: "Respecting all forms of life",
-    text: "Human beings are but one form of life upon this Earth, not the only one. We should not place ourselves above all other living beings, nor should we see the Earth as something that belongs to us. We are temporary stewards, sharing this planet with countless other forms of life. We should not allow other species to disappear for the sake of human interests. We must create space for life to coexist and learn to live in harmony with the natural world.",
+    text: "Human beings are but one form of life upon this Earth, not the only one. We should not place ourselves above all other living beings, nor should we see the Earth as something that belongs to us. We are temporary stewards, sharing this planet with countless other forms of life. We must create space for life to coexist and learn to live in harmony with the natural world.",
   },
 ];
 ---
 
 <MainLayout title="Home | A Seed A Forest">
   <section class="home-hero">
-    <img src="/images/team.jpeg" alt="A Seed A Forest community members" />
+    <img src={`${base}images/team.jpeg`} alt="A Seed A Forest community members" />
 
     <div>
       <h1>A place to grow together</h1>
+
       <p>
-        We provide a nature-adjacent learning place for children and adults. We believe that when we nurture our heart, we can celebrate positive attitudes, which grows into healthy habits, abilities and lead to a meaningful and sustainable life.
+        We provide a nature-adjacent learning place for children and adults.
+        We believe that when we nurture our heart, we can celebrate positive
+        attitudes, which grows into healthy habits, abilities and lead to a
+        meaningful and sustainable life.
       </p>
-      <a class="button" href="/events">Learn More</a>
+
+      <a class="button" href={`${base}events/`}>Learn More</a>
     </div>
   </section>
 
@@ -34,7 +41,7 @@ const values = [
     <div class="card-grid two-columns">
       {values.map((value) => (
         <article class="content-card">
-          <img src={value.image} alt={value.title} />
+          <img src={value.image} alt={value.title} loading="lazy" />
           <h3>{value.title}</h3>
           <p>{value.text}</p>
         </article>
@@ -44,7 +51,12 @@ const values = [
     <article class="content-card text-card">
       <h3>Passing on a spirit of respect and care</h3>
       <p>
-        Nature sustains life, but this does not place life above nature. We are part of the same continuous cycle, one in which every form of life is interconnected and contributes to the whole. As one part of this living system, humanity has a responsibility to build a sustainable and resilient future: one where we can thoughtfully make use of forests and natural resources without compromising the ecosystems that sustain us. This begins with education. We hope to cultivate a new way of thinking in future generations — one that teaches us to value what we have, cherish the resources entrusted to us and recognise the inherent value of every form of life. To cherish nature is to respect life. To respect life is to recognise that we are part of something greater than ourselves.
+        Nature sustains life, but this does not place life above nature. We are
+        part of the same continuous cycle, one in which every form of life is
+        interconnected and contributes to the whole. As one part of this living
+        system, humanity has a responsibility to build a sustainable and
+        resilient future. This begins with education and with recognising the
+        inherent value of every form of life.
       </p>
     </article>
   </section>

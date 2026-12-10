@@ -1,12 +1,14 @@
 ---
 import MainLayout from "../layouts/MainLayout.astro";
+
+const base = import.meta.env.BASE_URL;
 ---
 
 <MainLayout title="Contact Us | A Seed A Forest">
   <section class="contact-section">
     <div class="contact-card">
       <img
-        src="/images/asaf-team.jpeg"
+        src={`${base}images/asaf-team.jpeg`}
         alt="A Seed A Forest team members"
       />
 
@@ -26,11 +28,7 @@ import MainLayout from "../layouts/MainLayout.astro";
         </p>
 
         <p>
-          <svg
-            class="facebook-icon"
-            viewBox="0 0 24 24"
-            aria-hidden="true"
-          >
+          <svg class="facebook-icon" viewBox="0 0 24 24" aria-hidden="true">
             <path
               fill="currentColor"
               d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.09 4.39 23.07 10.13 24v-8.44H7.08v-3.49h3.05V9.49c0-3.03 1.79-4.7 4.55-4.7 1.32 0 2.7.24 2.7.24v2.99h-1.52c-1.5 0-1.97.94-1.97 1.9v2.28h3.35l-.54 3.49h-2.81V24C19.61 23.07 24 18.09 24 12.07Z"
