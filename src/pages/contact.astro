@@ -3,234 +3,53 @@ import MainLayout from "../layouts/MainLayout.astro";
 ---
 
 <MainLayout title="Contact Us | A Seed A Forest">
-  <section class="contact-page">
-    <div class="contact-heading">
-      <p class="eyebrow">WE'D LOVE TO HEAR FROM YOU</p>
-      <h1>Get in Touch</h1>
-      <p>
-        Have a question, an idea or simply want to learn more about us?
-        We'd love to hear from you!
-      </p>
-    </div>
+  <section class="contact-section">
+    <div class="contact-card">
+      <img
+        src="/images/asaf-team.jpeg"
+        alt="A Seed A Forest team members"
+      />
 
-    <div class="contact-container">
-      <!-- Contact Information -->
-      <section class="contact-info">
-        <h2>Contact Information</h2>
+      <div class="contact-details">
+        <h1>Connect with Us</h1>
+
         <p>
-          Feel free to reach out to us through any of the following channels.
+          <span aria-hidden="true">☎</span>
+          <a href="tel:+60124789168">+6012-4789168</a>
         </p>
 
-        <div class="info-item">
-          <span class="info-icon">✉</span>
-          <div>
-            <h3>Email</h3>
-            <p>hello@example.com</p>
-          </div>
-        </div>
+        <p>
+          <span aria-hidden="true">✉</span>
+          <a href="mailto:aseedaforest@gmail.com">
+            aseedaforest@gmail.com
+          </a>
+        </p>
 
-        <div class="info-item">
-          <span class="info-icon">☎</span>
-          <div>
-            <h3>Phone</h3>
-            <p>+60 12-345 6789</p>
-          </div>
-        </div>
+        <p>
+          <svg
+            class="facebook-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.09 4.39 23.07 10.13 24v-8.44H7.08v-3.49h3.05V9.49c0-3.03 1.79-4.7 4.55-4.7 1.32 0 2.7.24 2.7.24v2.99h-1.52c-1.5 0-1.97.94-1.97 1.9v2.28h3.35l-.54 3.49h-2.81V24C19.61 23.07 24 18.09 24 12.07Z"
+            />
+          </svg>
 
-        <div class="info-item">
-          <span class="info-icon">⌖</span>
-          <div>
-            <h3>Location</h3>
-            <p>Add your organisation's address here.</p>
-          </div>
-        </div>
-      </section>
-
-      <!-- Contact Form -->
-      <section class="contact-form-section">
-        <h2>Send Us a Message</h2>
-
-        <form>
-          <label for="name">Your Name</label>
-          <input
-            type="text"
-            id="name"
-            name="name"
-            placeholder="Enter your name"
-            required
-          />
-
-          <label for="email">Email Address</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="Enter your email"
-            required
-          />
-
-          <label for="subject">Subject</label>
-          <input
-            type="text"
-            id="subject"
-            name="subject"
-            placeholder="What is this regarding?"
-            required
-          />
-
-          <label for="message">Message</label>
-          <textarea
-            id="message"
-            name="message"
-            rows="5"
-            placeholder="Write your message here..."
-            required
-          ></textarea>
-
-          <button type="submit">Send Message</button>
-        </form>
-      </section>
+          <a
+            href="https://www.facebook.com/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            A Seed A Forest Association
+          </a>
+        </p>
+      </div>
     </div>
   </section>
+
+  <footer class="page-footer">
+    Come grow with us!
+  </footer>
 </MainLayout>
-
-<style>
-  .contact-page {
-    padding: 3rem 6% 5rem;
-  }
-
-  .contact-heading {
-    max-width: 700px;
-    margin: 0 auto 3rem;
-    text-align: center;
-  }
-
-  .eyebrow {
-    color: var(--color-forest);
-    font-size: 0.8rem;
-    letter-spacing: 3px;
-    font-weight: bold;
-  }
-
-  .contact-heading h1 {
-    color: var(--color-forest);
-    font-family: var(--font-heading);
-    font-size: clamp(2.5rem, 5vw, 4rem);
-    margin: 0.5rem 0 1rem;
-  }
-
-  .contact-heading p {
-    line-height: 1.7;
-  }
-
-  .contact-container {
-    max-width: 1100px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: 0.8fr 1.2fr;
-    gap: 2rem;
-  }
-
-  .contact-info {
-    background: var(--color-deep-green);
-    color: var(--color-cream);
-    padding: 2.5rem;
-    border-radius: 12px;
-  }
-
-  .contact-info h2,
-  .contact-form-section h2 {
-    font-family: var(--font-heading);
-    margin-top: 0;
-  }
-
-  .contact-info > p {
-    line-height: 1.7;
-    margin-bottom: 2rem;
-  }
-
-  .info-item {
-    display: flex;
-    align-items: flex-start;
-    gap: 1rem;
-    margin: 2rem 0;
-  }
-
-  .info-icon {
-    font-size: 1.5rem;
-  }
-
-  .info-item h3 {
-    margin: 0 0 0.4rem;
-  }
-
-  .info-item p {
-    margin: 0;
-    line-height: 1.6;
-  }
-
-  .contact-form-section {
-    background: var(--color-card);
-    padding: 2.5rem;
-    border-radius: 12px;
-  }
-
-  form {
-    display: flex;
-    flex-direction: column;
-    gap: 0.7rem;
-  }
-
-  label {
-    font-weight: bold;
-    margin-top: 0.5rem;
-  }
-
-  input,
-  textarea {
-    width: 100%;
-    padding: 0.9rem;
-    border: 1px solid #aaa094;
-    border-radius: 6px;
-    background: var(--color-cream);
-    color: var(--color-brown);
-    font: inherit;
-  }
-
-  textarea {
-    resize: vertical;
-  }
-
-  input:focus,
-  textarea:focus {
-    outline: 2px solid var(--color-forest);
-    outline-offset: 2px;
-  }
-
-  button {
-    margin-top: 1rem;
-    padding: 1rem;
-    border: none;
-    border-radius: 6px;
-    background: var(--color-forest);
-    color: white;
-    font: inherit;
-    font-weight: bold;
-    cursor: pointer;
-  }
-
-  button:hover {
-    background: var(--color-deep-green);
-  }
-
-  @media (max-width: 750px) {
-    .contact-container {
-      grid-template-columns: 1fr;
-    }
-
-    .contact-info,
-    .contact-form-section {
-      padding: 1.5rem;
-    }
-  }
-</style>
